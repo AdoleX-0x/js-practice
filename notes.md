@@ -1,0 +1,5 @@
+let makes a box whose contents you can replace later
+const makes a box whose contents are fixed
+typeof and variable name inside console.log tells me what ttype of the value stored in the variable right now
+When you use a + sign between a number and a number as a string, JS joins the numbers together, but using a minus, JS converts it to a number and then do the maths. This is known as Type coercion. Also *, / does same thing as -.
+typeof null returns null and datatype as object and this wasnt changed because it would break many old websites. Undefined datatype is saying that this variable exist but nothing is assigned to it yet. Also, the null is the programmer saying the variable was kept empty on purpose
