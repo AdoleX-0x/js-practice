@@ -7,3 +7,4 @@ On chrome, you can easily tell which line of code every script is on but on the 
 given two numbers, x and y. x%y divides x by y and gives the remainder as the answer. If they divide equally it returns 0. with %2, even number always gives 0 and odd gives 1. so x % 2 === 0, means that x is even
 operator == converts datatype to the same in comparison. so "5" == 5 would return true, but === doesnt, it checks if they are equal and match.
 += and -= makes a variable adds itself and subtract itself from the provided value and then updates itself. ++ adds one to the variable.
+you always use ++ when its on a line itself and x + 1 inside a sentence.
