@@ -4,3 +4,6 @@ typeof and variable name inside console.log tells me what ttype of the value sto
 When you use a + sign between a number and a number as a string, JS joins the numbers together, but using a minus, JS converts it to a number and then do the maths. This is known as Type coercion. Also *, / does same thing as -.
 typeof null returns null and datatype as object and this wasnt changed because it would break many old websites. Undefined datatype is saying that this variable exist but nothing is assigned to it yet. Also, the null is the programmer saying the variable was kept empty on purpose
 On chrome, you can easily tell which line of code every script is on but on the terminal you cant.
+given two numbers, x and y. x%y divides x by y and gives the remainder as the answer. If they divide equally it returns 0. with %2, even number always gives 0 and odd gives 1. so x % 2 === 0, means that x is even
+operator == converts datatype to the same in comparison. so "5" == 5 would return true, but === doesnt, it checks if they are equal and match.
++= and -= makes a variable adds itself and subtract itself from the provided value and then updates itself. ++ adds one to the variable.
