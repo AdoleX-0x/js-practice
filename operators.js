@@ -21,4 +21,8 @@ total += 1500;
 total += 2500;
 total -= 1000;
 total++;
-console.log(total);
+console.log(total); 
+const myNames = "AdoleX";
+const age = 27;
+console.log(`My Name is ${myNames} and I am ${age} years old, Next year I will be ${age+1}`)
+console.log("My name is " + myNames + " and I am " + age + " years old")
