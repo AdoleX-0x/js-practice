@@ -9,4 +9,3 @@ console.log(`Tip in %: ${tip}`)
 console.log(`Total Amount of tip: ${tipTotal}`)
 console.log(`Total Bill: ${totalBill}`)
 console.log(`Amound Shared: ${amountShared.toFixed(2)}`)
-
