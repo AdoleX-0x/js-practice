@@ -9,3 +9,6 @@ operator == converts datatype to the same in comparison. so "5" == 5 would retur
 += and -= makes a variable adds itself and subtract itself from the provided value and then updates itself. ++ adds one to the variable.
 you always use ++ when its on a line itself and x + 1 inside a sentence.
 .tofixed changed the number in the variable to string, so always do all your calculations first before using .tofixed to round up numbers. Javascript doesnt have float, it treats all as numbers. 
+
+Math.random() helps to give random numbers and then Math.floor helps in making the number whole
+using if, else if and else. the structure is if, the condition and the output.
