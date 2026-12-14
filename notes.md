@@ -12,3 +12,4 @@ you always use ++ when its on a line itself and x + 1 inside a sentence.
 
 Math.random() helps to give random numbers and then Math.floor helps in making the number whole
 using if, else if and else. the structure is if, the condition and the output.
+When using < ,=, >, we always use one line for each, no overlap, javascript reads one line after another and never gives the second condition a chance if they are under same condition
