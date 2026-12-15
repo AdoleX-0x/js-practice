@@ -9,3 +9,8 @@ function showTask(task){
 showTask("Buy Bread")
 showTask("Buy Food")
 showTask("Arrange the clothes")
+const button = document.getElementById("addButton");
+button.addEventListener("click", function() {
+    showTask ("New Task");
+    title.textContent = "New Notes"
+});

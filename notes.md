@@ -16,13 +16,18 @@ When using < ,=, >, we always use one line for each, no overlap, javascript read
 function allows to write set of steps once and reuse them. It takes an input an applies the steps to the input and an answer comes out. The return is what sends the answer out. In scenerios where you dont need an answer back, you do not add return.
 
 showTask notes
-
 • const item = document.createElement("li") takes out a blank sticky note.
 • item.textContent = task writes the task I give it on that note.
 • list.appendChild(item) sticks the note onto my list on the page.
 • I call it after the function with showTask("..."), and each call makes a new note.
 
 Order matters
-
 • const list is best at the top. It still works below the function if it comes before the calls.
 • If it's below the calls, it crashes, and an error stops everything after it.
+
+Click events
+• Add the button in index.html with an ID so it shows on the page.
+• In script.js, grab it with getElementById and save it in a variable with a clear name, like button.
+• button.addEventListener("click", function () { ... }) tells the button to listen for a click.
+• On each click, it runs everything inside the curly brackets, top to bottom: add tasks, change the title, change the button text.
+• Refreshing the page resets it, because those changes aren't saved.
