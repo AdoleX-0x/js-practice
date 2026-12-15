@@ -13,3 +13,16 @@ you always use ++ when its on a line itself and x + 1 inside a sentence.
 Math.random() helps to give random numbers and then Math.floor helps in making the number whole
 using if, else if and else. the structure is if, the condition and the output.
 When using < ,=, >, we always use one line for each, no overlap, javascript reads one line after another and never gives the second condition a chance if they are under same condition
+function allows to write set of steps once and reuse them. It takes an input an applies the steps to the input and an answer comes out. The return is what sends the answer out. In scenerios where you dont need an answer back, you do not add return.
+
+showTask notes
+
+• const item = document.createElement("li") takes out a blank sticky note.
+• item.textContent = task writes the task I give it on that note.
+• list.appendChild(item) sticks the note onto my list on the page.
+• I call it after the function with showTask("..."), and each call makes a new note.
+
+Order matters
+
+• const list is best at the top. It still works below the function if it comes before the calls.
+• If it's below the calls, it crashes, and an error stops everything after it.
